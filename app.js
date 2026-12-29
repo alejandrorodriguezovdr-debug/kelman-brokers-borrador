@@ -1,5 +1,5 @@
 /* ==========================================================================
-   KELMAN BROKERS · app.js  (vanilla, sin dependencias; mismo patrón que la landing de Silvestre)
+   KELMAN BROKERS · app.js  v4 (vanilla, sin dependencias; mismo patrón que la landing de Silvestre)
    Fecha del webinar (siguiente sesión, desde webinar.js) · atribución (UTM) · píxel · CTA fijo · video ·
    formulario → n8n → página de gracias · gracias: agregar al calendario.
    ========================================================================== */
@@ -45,6 +45,22 @@
     try { guardada = JSON.parse(store.get('k_sesion') || 'null'); } catch (e) { guardada = null; }
     const vigente = guardada && guardada.fin > Date.now() ? guardada : null;
     pintarSesion(page === 'gracias' && vigente ? vigente : KW.proxima(W));
+  }
+
+  /* ---------- Cuenta regresiva a la sesión (junto al formulario) ---------- */
+  const cuenta = document.getElementById('cuenta');
+  if (cuenta && sesion && T.cuenta) {
+    const C = T.cuenta;
+    const pinta = () => {
+      const ms = sesion.inicio - Date.now();
+      if (Date.now() >= sesion.inicio && Date.now() < sesion.fin) { cuenta.textContent = C.en_vivo; cuenta.hidden = false; return; }
+      if (ms <= 0) { cuenta.hidden = true; return; }
+      const dd = Math.floor(ms / 864e5), hh = Math.floor(ms / 36e5) % 24, mm = Math.floor(ms / 6e4) % 60;
+      cuenta.innerHTML = '<span>' + C.titulo + '</span>' + (dd ? '<span><b>' + dd + '</b>' + C.dias + '</span>' : '') + '<span><b>' + hh + '</b>' + C.horas + '</span>' + '<span><b>' + mm + '</b>' + C.min + '</span>';
+      cuenta.hidden = false;
+    };
+    pinta();
+    setInterval(pinta, 30000);
   }
 
   /* ---------- Atribución (UTM, click ids): se guarda 90 días ---------- */
@@ -208,6 +224,9 @@
       pais: ph.pais,
       correo: fld('correo').value.trim().toLowerCase(),
       perfil: fld('perfil').value,
+      // Todo registro de esta landing entra como broker (campo oculto, ya marcado; config.json → contacto.tipo)
+      tipo_contacto: (fld('tipo_contacto') && fld('tipo_contacto').value) || 'Broker',
+      es_broker: true,
       consentimiento: true,
       consentimiento_texto: `${F.consentimiento_antes} ${F.consentimiento_link} ${F.consentimiento_despues}`,
       sesion_inicio_utc: s ? new Date(s.inicio).toISOString() : '',
