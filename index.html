@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Outfit:wght@200;300;400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css?v=05069949">
+<link rel="stylesheet" href="styles.css?v=75051319">
 <script>
   /* La apertura solo se prepara si hay JS y no se pidió reducir movimiento. Si motion.js no arranca en 4 s, todo se muestra. */
   (function (d) {
@@ -44,14 +44,14 @@
   <!-- 01 · Hero: fotos con movimiento lento y la tarjeta con el gancho, la fecha y el CTA -->
   <section class="hero" id="inicio" aria-labelledby="h1">
     <div class="hero__media" id="hero-media" aria-hidden="true">
-      <div class="hero__slide"><div class="pic"><img src="assets/img/marietta-960.webp" srcset="assets/img/marietta-480.webp 480w, assets/img/marietta-960.webp 960w, assets/img/marietta-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"></div></div><div class="hero__slide"><div class="pic"><img src="assets/img/silvestre-960.webp" srcset="assets/img/silvestre-480.webp 480w, assets/img/silvestre-960.webp 960w, assets/img/silvestre-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="lazy" decoding="async"></div></div>
+      <div class="hero__slide"><div class="pic"><img src="assets/img/marietta-960.webp" srcset="assets/img/marietta-480.webp 480w, assets/img/marietta-960.webp 960w, assets/img/marietta-1600.webp 1600w, assets/img/marietta-2400.webp 2400w" sizes="(max-width: 767px) 60vh, 100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"></div></div><div class="hero__slide"><div class="pic"><img src="assets/img/silvestre-960.webp" srcset="assets/img/silvestre-480.webp 480w, assets/img/silvestre-960.webp 960w, assets/img/silvestre-1600.webp 1600w, assets/img/silvestre-2400.webp 2400w" sizes="(max-width: 767px) 60vh, 100vw" alt="" width="1600" height="900" loading="lazy" decoding="async"></div></div>
     </div>
     <div class="hero__shade" aria-hidden="true"></div>
     <div class="hero__e" id="hero-e" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="wrap hero__in">
       <div class="hero__card" id="hero-card">
-        <p class="eyebrow hero__el">Webinar en vivo para brokers inmobiliarios</p>
-        <h1 class="h1 js-lines" id="h1">Amplía tu portafolio inmobiliario con <span class="nw"><em>Kelman</em>.</span></h1>
+        <p class="eyebrow hero__el">Amplía tu portafolio inmobiliario con Kelman</p>
+        <h1 class="h1 js-lines" id="h1">Webinar en vivo para <em>brokers</em> e inmobiliarias.</h1>
         <p class="hero__sub hero__el">Conoce nuestro portafolio de desarrollos premium en el sureste mexicano, los esquemas de comisiones y cómo integrarte a nuestra red comercial.</p>
         <div class="hero__fecha hero__el">
           <p class="hero__dia"><time data-sesion="fecha" datetime="2027-01-13T01:00:00.000Z">Martes 12 de enero de 2027</time></p>
@@ -88,13 +88,23 @@
       <div class="sec__head">
         <p class="eyebrow js-fade">Portafolio</p>
         <h2 class="h2 js-lines" id="t-portafolio">Un portafolio para diferentes perfiles de compradores.</h2>
-        <p class="lead js-fade">Explora oportunidades residenciales en Mérida e Isla Mujeres y descubre qué productos pueden encajar con tus clientes.</p>
+        <p class="lead js-fade">Explora oportunidades residenciales en Tulum, Mérida e Isla Mujeres y descubre qué productos pueden encajar con tus clientes.</p>
       </div>
       <ul class="proys" role="list">
         <li class="proy">
-          <div class="proy__media"><div class="pic"><img src="assets/img/silvestre-960.webp" srcset="assets/img/silvestre-480.webp 480w, assets/img/silvestre-960.webp 960w, assets/img/silvestre-1600.webp 1600w" sizes="(min-width: 1024px) 380px, (min-width: 640px) 46vw, 92vw" alt="Silvestre, Mérida: casa club" width="1600" height="900" loading="lazy" decoding="async"></div></div>
+          <div class="proy__media"><div class="pic"><img src="assets/img/marietta-card-960.webp" srcset="assets/img/marietta-card-640.webp 640w, assets/img/marietta-card-960.webp 960w, assets/img/marietta-card-1280.webp 1280w, assets/img/marietta-card-1600.webp 1600w" sizes="(min-width: 1360px) 760px, (min-width: 900px) 56vw, 92vw" alt="Marietta, Isla Mujeres: edificio y alberca frente al mar" width="1600" height="1440" loading="lazy" decoding="async"></div></div>
           <div class="proy__txt">
             <span class="proy__n" aria-hidden="true">01</span>
+            <h3 class="proy__t">Marietta</h3>
+            <p class="proy__m">Isla Mujeres</p>
+            <p class="proy__tipo">Residencias de 3 y 4 recámaras y PH</p>
+            
+            <a class="proy__link" href="#registro" data-cta="portafolio">Conócelo en el webinar</a>
+          </div>
+        </li><li class="proy">
+          <div class="proy__media"><div class="pic"><img src="assets/img/silvestre-card-960.webp" srcset="assets/img/silvestre-card-640.webp 640w, assets/img/silvestre-card-960.webp 960w, assets/img/silvestre-card-1280.webp 1280w, assets/img/silvestre-card-1600.webp 1600w" sizes="(min-width: 1360px) 760px, (min-width: 900px) 56vw, 92vw" alt="Silvestre, Mérida: casa club al atardecer" width="1600" height="1440" loading="lazy" decoding="async"></div></div>
+          <div class="proy__txt">
+            <span class="proy__n" aria-hidden="true">02</span>
             <h3 class="proy__t">Silvestre</h3>
             <p class="proy__m">Mérida</p>
             <p class="proy__tipo">Lotes residenciales</p>
@@ -102,12 +112,52 @@
             <a class="proy__link" href="#registro" data-cta="portafolio">Conócelo en el webinar</a>
           </div>
         </li><li class="proy">
-          <div class="proy__media"><div class="pic"><img src="assets/img/marietta-960.webp" srcset="assets/img/marietta-480.webp 480w, assets/img/marietta-960.webp 960w, assets/img/marietta-1600.webp 1600w" sizes="(min-width: 1024px) 380px, (min-width: 640px) 46vw, 92vw" alt="Marietta, Isla Mujeres: edificio frente al mar" width="1600" height="900" loading="lazy" decoding="async"></div></div>
+          <div class="proy__media"><div class="pic"><img src="assets/img/humana-card-960.webp" srcset="assets/img/humana-card-640.webp 640w, assets/img/humana-card-960.webp 960w, assets/img/humana-card-1280.webp 1280w, assets/img/humana-card-1600.webp 1600w" sizes="(min-width: 1360px) 760px, (min-width: 900px) 56vw, 92vw" alt="Humana, Tulum: edificios y alberca entre la selva" width="1600" height="1440" loading="lazy" decoding="async"></div></div>
           <div class="proy__txt">
-            <span class="proy__n" aria-hidden="true">02</span>
-            <h3 class="proy__t">Marietta</h3>
-            <p class="proy__m">Isla Mujeres</p>
-            <p class="proy__tipo">Residencias de 3 y 4 recámaras y PH</p>
+            <span class="proy__n" aria-hidden="true">03</span>
+            <h3 class="proy__t">Humana</h3>
+            <p class="proy__m">Tulum</p>
+            <p class="proy__tipo">Estudios, 1 y 2 recámaras y PH</p>
+            
+            <a class="proy__link" href="#registro" data-cta="portafolio">Conócelo en el webinar</a>
+          </div>
+        </li><li class="proy">
+          <div class="proy__media"><div class="pic"><img src="assets/img/arthouse-merida-card-960.webp" srcset="assets/img/arthouse-merida-card-640.webp 640w, assets/img/arthouse-merida-card-960.webp 960w, assets/img/arthouse-merida-card-1280.webp 1280w, assets/img/arthouse-merida-card-1600.webp 1600w" sizes="(min-width: 1360px) 760px, (min-width: 900px) 56vw, 92vw" alt="ArtHouse Mérida: alberca central y las dos torres" width="1600" height="1440" loading="lazy" decoding="async"></div></div>
+          <div class="proy__txt">
+            <span class="proy__n" aria-hidden="true">04</span>
+            <h3 class="proy__t">ArtHouse Mérida</h3>
+            <p class="proy__m">Mérida</p>
+            <p class="proy__tipo">Departamentos en torre residencial</p>
+            
+            <a class="proy__link" href="#registro" data-cta="portafolio">Conócelo en el webinar</a>
+          </div>
+        </li><li class="proy">
+          <div class="proy__media"><div class="pic"><img src="assets/img/arthouse-tulum-card-960.webp" srcset="assets/img/arthouse-tulum-card-640.webp 640w, assets/img/arthouse-tulum-card-960.webp 960w, assets/img/arthouse-tulum-card-1280.webp 1280w, assets/img/arthouse-tulum-card-1600.webp 1600w" sizes="(min-width: 1360px) 760px, (min-width: 900px) 56vw, 92vw" alt="ArtHouse Tulum: alberca rodeada de selva" width="1600" height="1440" loading="lazy" decoding="async"></div></div>
+          <div class="proy__txt">
+            <span class="proy__n" aria-hidden="true">05</span>
+            <h3 class="proy__t">ArtHouse Tulum</h3>
+            <p class="proy__m">Tulum</p>
+            <p class="proy__tipo">Departamentos de 1 y 2 recámaras y PH</p>
+            
+            <a class="proy__link" href="#registro" data-cta="portafolio">Conócelo en el webinar</a>
+          </div>
+        </li><li class="proy">
+          <div class="proy__media"><div class="pic"><img src="assets/img/boga-card-960.webp" srcset="assets/img/boga-card-640.webp 640w, assets/img/boga-card-960.webp 960w, assets/img/boga-card-1280.webp 1280w, assets/img/boga-card-1600.webp 1600w" sizes="(min-width: 1360px) 760px, (min-width: 900px) 56vw, 92vw" alt="Boga, Telchac Puerto: edificio y alberca" width="1600" height="1440" loading="lazy" decoding="async"></div></div>
+          <div class="proy__txt">
+            <span class="proy__n" aria-hidden="true">06</span>
+            <h3 class="proy__t">Boga</h3>
+            <p class="proy__m">Telchac Puerto</p>
+            <p class="proy__tipo">Residencias de 4 recámaras y PH</p>
+            
+            <a class="proy__link" href="#registro" data-cta="portafolio">Conócelo en el webinar</a>
+          </div>
+        </li><li class="proy">
+          <div class="proy__media"><div class="pic"><img src="assets/img/ophelia-card-960.webp" srcset="assets/img/ophelia-card-640.webp 640w, assets/img/ophelia-card-960.webp 960w, assets/img/ophelia-card-1280.webp 1280w, assets/img/ophelia-card-1600.webp 1600w" sizes="(min-width: 1360px) 760px, (min-width: 900px) 56vw, 92vw" alt="Ophelia, Tulum: alberca y casa club" width="1600" height="1440" loading="lazy" decoding="async"></div></div>
+          <div class="proy__txt">
+            <span class="proy__n" aria-hidden="true">07</span>
+            <h3 class="proy__t">Ophelia</h3>
+            <p class="proy__m">Tulum</p>
+            <p class="proy__tipo">Estudios y departamentos de 1 y 2 recámaras</p>
             
             <a class="proy__link" href="#registro" data-cta="portafolio">Conócelo en el webinar</a>
           </div>
@@ -244,13 +294,13 @@
   <a class="btn btn--full" href="#registro" tabindex="-1" data-cta="sticky">Quiero registrarme</a>
 </div>
 
-<script src="n8n.config.js?v=05069949"></script>
-<script src="webinar.js?v=05069949" defer></script>
+<script src="n8n.config.js?v=75051319"></script>
+<script src="webinar.js?v=75051319" defer></script>
 <script src="assets/vendor/gsap/gsap.min.js" defer></script>
 <script src="assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/gsap/SplitText.min.js" defer></script>
 <script src="assets/vendor/gsap/lenis.min.js" defer></script>
-<script src="app.js?v=05069949" defer></script>
-<script src="motion.js?v=05069949" defer></script>
+<script src="app.js?v=75051319" defer></script>
+<script src="motion.js?v=75051319" defer></script>
 </body>
 </html>
