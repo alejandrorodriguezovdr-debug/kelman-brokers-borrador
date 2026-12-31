@@ -193,6 +193,11 @@ html.intro .hero__shade { opacity: 0; }
 .proy__m { margin-top: .35rem; font-size: .8125rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--acento-texto); }
 .proy__tipo { margin-top: 1rem; color: var(--suave); font-size: 1.0625rem; }
 .proy__p { margin-top: .5rem; font-weight: 500; color: var(--tinta); }
+.proy__c { margin-top: 1.5rem; padding-left: 1.1rem; border-left: 1px solid var(--acento); }
+.proy__c p { display: flex; align-items: center; gap: 1rem; }
+.proy__c b { font-weight: 200; font-size: clamp(2.6rem, 2rem + 1.8vw, 3.75rem); line-height: 1; letter-spacing: -.03em; color: var(--tinta); font-variant-numeric: tabular-nums; }
+.proy__c span { max-width: 9rem; font-size: .75rem; font-weight: 500; line-height: 1.5; letter-spacing: .16em; text-transform: uppercase; color: var(--suave); }
+.proy__c small { display: block; margin-top: .6rem; font-size: .8125rem; color: var(--suave); }
 .proy__link { position: relative; display: inline-block; margin-top: 1.75rem; padding: .35rem 0; font-size: .75rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--tinta); }
 .proy__link::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--acento); transform-origin: left; transition: transform .5s var(--ease); }
 .proy__link:hover::after { transform: scaleX(.35); }
@@ -329,8 +334,5 @@ html.intro .hero__shade { opacity: 0; }
 .gracias__cal-t { width: 100%; font-size: .6875rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--acento-texto); }
 @media (max-width: 639px) { .gracias__cal .btn, .gracias__grupo .btn { width: 100%; } }
 
-/* borrador (vista previa) */
-.borrador { position: relative; z-index: 50; height: 2rem; display: flex; align-items: center; justify-content: center; padding: 0 var(--gut); background: var(--acento); color: #111; font-size: .6875rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-body.is-borrador .hdr { top: 2rem; }
 .nw { white-space: nowrap; }
 @media (max-width: 479px) { .cuenta { gap: .35rem .8rem; letter-spacing: .1em; } .cuenta b { font-size: 1.6rem; margin-right: .2rem; } }
