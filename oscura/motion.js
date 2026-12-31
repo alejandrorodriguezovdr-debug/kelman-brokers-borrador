@@ -103,11 +103,16 @@
     const tl = G.timeline({ defaults: { ease: 'expo.inOut' } });
     if (first) {
       G.set('#hero-e', { display: 'grid' });
-      G.set(media, { clipPath: 'inset(50% 50% 50% 50%)' });
+      // la foto se abre desde donde está la «E» (centro de la pantalla), aunque la foto sea más baja o más alta que la pantalla
+      const mr = media.getBoundingClientRect(), er = $('#hero-e').getBoundingClientRect();
+      const cy = Math.max(0, Math.min(100, ((er.top + er.height / 2) - mr.top) / mr.height * 100)).toFixed(2);
+      const cerrada = `inset(${cy}% 50% ${(100 - cy).toFixed(2)}% 50%)`;
+      G.set(media, { clipPath: cerrada });
       G.set('.hero__shade', { opacity: 0 });
       tl.fromTo(bars, { scaleX: 0 }, { scaleX: 1, duration: .9, stagger: .12, ease: 'expo.out' })
         .to(bars, { scaleX: 0, transformOrigin: 'right', duration: .6, stagger: .08, ease: 'expo.in' }, '+=.25')
-        .to(media, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.6 }, '-=.35')
+        // fromTo y no to: el navegador abrevia el inset() y con to() un lado se abre de golpe
+        .fromTo(media, { clipPath: cerrada }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.6, immediateRender: false }, '-=.35')
         .to('.hero__shade', { opacity: 1, duration: 1.2, ease: 'power2.out' }, '-=1');
     } else {
       tl.fromTo(media, { clipPath: 'inset(8% 8% 8% 8%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.2 });

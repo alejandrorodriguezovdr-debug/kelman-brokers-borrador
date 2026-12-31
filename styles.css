@@ -140,8 +140,8 @@ body[data-page=gracias] .hdr { position: sticky; }
 .hero__cue span::after { content: ''; position: absolute; inset: 0; background: #FFF; animation: cue 2.4s var(--ease) infinite; }
 @keyframes cue { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(100%); } }
 @media (min-width: 900px) { .hero__cue { display: grid; } }
-/* la «E» del logo: tres barras naranjas que abren la página */
-.hero__e { position: absolute; z-index: 3; left: 50%; top: 50%; display: none; gap: 11px; width: 74px; transform: translate(-50%, -50%); pointer-events: none; }
+/* la «E» del logo: tres barras naranjas que abren la página. Va al centro de la pantalla (svh), no del hero: en celular y en laptops bajas el hero es más alto que la pantalla */
+.hero__e { position: absolute; z-index: 3; left: 50%; top: 50vh; top: 50svh; display: none; gap: 11px; width: 74px; transform: translate(-50%, -50%); pointer-events: none; }
 .hero__e i { display: block; height: 12px; background: var(--acento); transform-origin: left; }
 html.intro .hero__e { display: grid; }
 html.intro .hero__card, html.intro .hero__cue, html.intro .hdr { visibility: hidden; }
